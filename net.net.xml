@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2025-08-13 14:16:02 by Eclipse SUMO netconvert Version 1.23.1
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="nodes.nod.xml"/>
+        <edge-files value="edges.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="net.net.xml"/>
+    </output>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="300.00,0.00" convBoundary="0.00,0.00,400.00,0.00" origBoundary="-300.00,0.00,100.00,0.00" projParameter="!"/>
+
+    <edge id=":jn_0" function="internal">
+        <lane id=":jn_0_0" index="0" speed="20.00" length="0.10" shape="300.00,-1.60 300.00,-1.60"/>
+    </edge>
+
+    <edge id="in" from="up" to="jn" priority="-1">
+        <lane id="in_0" index="0" speed="20.00" length="300.00" shape="0.00,-1.60 300.00,-1.60"/>
+    </edge>
+    <edge id="out" from="jn" to="down" priority="-1">
+        <lane id="out_0" index="0" speed="20.00" length="100.00" shape="300.00,-1.60 400.00,-1.60"/>
+    </edge>
+
+    <tlLogic id="J1" type="static" programID="0" offset="0">
+        <phase duration="80" state="G"/>
+        <phase duration="5"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+
+    <junction id="down" type="dead_end" x="400.00" y="0.00" incLanes="out_0" intLanes="" shape="400.00,-3.20 400.00,0.00"/>
+    <junction id="jn" type="traffic_light" x="300.00" y="0.00" incLanes="in_0" intLanes=":jn_0_0" shape="300.00,0.00 300.00,-3.20 300.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="up" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="0.00,0.00 0.00,-3.20"/>
+
+    <connection from="in" to="out" fromLane="0" toLane="0" via=":jn_0_0" tl="J1" linkIndex="0" dir="s" state="O"/>
+
+    <connection from=":jn_0" to="out" fromLane="0" toLane="0" dir="s" state="M"/>
+
+</net>

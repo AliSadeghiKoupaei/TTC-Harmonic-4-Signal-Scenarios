@@ -1,0 +1,6 @@
+<additional>
+  <tlLogic id="J1" programID="p" offset="0" type="static">
+    <phase duration="60"  state="r"/>           <!-- 0–60 red -->
+    <phase duration="100000" state="G"/>        <!-- then green "forever" -->
+  </tlLogic>
+</additional>

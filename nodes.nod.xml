@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+  <!-- upstream node 300 m before the signal -->
+  <node id="up" x="-300" y="0" type="priority"/>
+  <!-- signalized stop line / intersection -->
+  <node id="jn" x="0" y="0" type="traffic_light" tl="J1"/>
+  <!-- downstream continuation -->
+  <node id="down" x="100" y="0" type="priority"/>
+</nodes>

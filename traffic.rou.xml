@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<routes>
+  <vType id="IDM" carFollowModel="IDM"
+         tau="1.0" accel="2.6" decel="4.0"
+         length="4.5" minGap="2.5" sigma="0.0"
+         maxSpeed="13.9" guiShape="passenger"/>
+
+  <route id="r0" edges="in out"/>
+
+  <!-- Exactly 1000 vehicles, starting at t=0, one every 0.5 s -->
+  <flow id="main" type="IDM" route="r0"
+        begin="0" number="1000" period="0.5"
+        departLane="0" departSpeed="max" departPos="base"/>
+</routes>

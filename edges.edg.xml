@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+  <!-- single-lane approach (length ≈300 m), then leave the junction -->
+  <edge id="in"  from="up"   to="jn"   numLanes="1" speed="20"/>
+  <edge id="out" from="jn"   to="down" numLanes="1" speed="20"/>
+</edges>
